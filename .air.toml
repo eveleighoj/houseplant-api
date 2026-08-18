@@ -1,0 +1,9 @@
+[build]
+  cmd = "go build -o ./tmp/server ./cmd/server"
+  bin = "./tmp/server"
+  include_ext = ["go"]
+  exclude_dir = ["tmp", "docs", "scripts"]
+  delay = 500
+
+[misc]
+  clean_on_exit = true
